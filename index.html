@@ -9,139 +9,84 @@
 </head>
 <body>
 
-<header class="topbar">
-  <a class="wordmark" href="#top">DAEMON<span>.</span></a>
-  <nav class="index-nav">
-    <a href="#problem"><i>01</i> Problem</a>
-    <a href="#systems"><i>02</i> Systems</a>
-    <a href="#build"><i>03</i> Build</a>
-    <a href="#talk" class="talk-link">Let's Talk →</a>
-  </nav>
+<header class="site-header">
+  <div class="bar">
+    <a class="wordmark" href="index.html">DAEMON<span>.</span></a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.main-nav').classList.toggle('open')">&#9776;</button>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="problem.html">The Problem</a>
+      <a href="systems.html">Systems</a>
+      <a href="build.html">What We Build</a>
+      <a href="contact.html" class="nav-cta">Let's Talk</a>
+    </nav>
+  </div>
 </header>
 
-<main id="top">
-
-<!-- HERO -->
 <section class="hero">
-  <div class="hero-main">
-    <p class="file-line">daemon_studio — /home — est. systems online</p>
-    <h1>Your business has enough to worry about. Let <em>software</em> handle some of the work.</h1>
-    <p class="hero-p">We destroy human bottlenecks and data silos. Daemon engineers atomic data pipelines, custom API connections, and automated workflows that unify your disjointed tools into a singular operational command center.</p>
-    <p class="hero-cta"><a href="#talk">Start a project</a> <span>or</span> <a href="#systems" class="quiet">see the systems ↓</a></p>
-  </div>
-  <aside class="hero-rail" aria-label="Stack">
-    <p class="rail-title">STACK</p>
-    <ul>
-      <li>Python</li>
-      <li>Django</li>
-      <li>Next.js</li>
-      <li>Rust</li>
-      <li>React</li>
-      <li>TypeScript</li>
-      <li>PostgreSQL</li>
-    </ul>
-    <p class="rail-title rail-gap">STATUS</p>
-    <ul class="status-list">
-      <li><b class="dot"></b>Pipeline — active</li>
-      <li><b class="dot"></b>Automation — running</li>
-      <li><b class="dot"></b>Ledger lag — 0.00ms</li>
-    </ul>
-  </aside>
-  <div class="hero-ghost" aria-hidden="true">DAEMON</div>
-</section>
-
-<!-- PROBLEM — index table -->
-<section id="problem" class="block">
-  <div class="block-head">
-    <span class="block-no">01</span>
-    <h2>The problem</h2>
-    <span class="block-note">read before the systems</span>
-  </div>
-  <div class="rows">
-    <article class="row">
-      <span class="row-no">/a</span>
-      <h3>Your business shouldn't run on copy-paste.</h3>
-      <p>If your business is still running on copy-pasting files and manually transferring data between systems, that time is coming straight out of your day — every day.</p>
-    </article>
-    <article class="row">
-      <span class="row-no">/b</span>
-      <h3>You don't have a software problem. You have a handoff problem.</h3>
-      <p>A lot of businesses don't have a software problem. They have a handoff problem — work stalls every time it passes from one person, one tool, or one spreadsheet to the next.</p>
-    </article>
-    <article class="row">
-      <span class="row-no">/c</span>
-      <h3>If your business requires you to be everywhere — read this.</h3>
-      <p>When every booking, record, and update depends on you personally, the business can't run without you in the room. Systems should carry that weight instead.</p>
-    </article>
-  </div>
-</section>
-
-<!-- SYSTEMS -->
-<section id="systems" class="block">
-  <div class="block-head">
-    <span class="block-no">02</span>
-    <h2>The systems</h2>
-    <span class="block-note">proprietary infrastructure · systems design · workflow optimization</span>
-  </div>
-
-  <article class="sys">
-    <div class="sys-side"><span class="sys-no">S.01</span><span class="sys-cat">Systems &amp; Infrastructure</span></div>
-    <div class="sys-body">
-      <h3>Proprietary Backends &amp; Internal Tools</h3>
-      <p>Off-the-shelf software rarely fits. Your business shouldn't run on messy spreadsheets and fragmented data. We engineer custom, web-first internal tools and data pipelines that map exactly to your operations — whether you need a centralized dashboard to drive decision-making or a scalable backend for your next SaaS product, we pull your disjointed systems into one clean interface.</p>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">SOFTWARE STUDIO — ACCEPTING NEW PROJECTS</p>
+      <h1>Your business has enough to worry about. Let <em>software</em> handle some of the work.</h1>
+      <p class="lede">We destroy human bottlenecks and data silos. Daemon engineers atomic data pipelines, custom API connections, and automated workflows that unify your disjointed tools into a singular operational command center.</p>
+      <div class="hero-actions">
+        <a class="btn btn-dark" href="contact.html">Let's Talk</a>
+        <a class="btn btn-line" href="systems.html">See the Systems</a>
+      </div>
     </div>
-  </article>
+    <aside class="status-card">
+      <p class="status-head">SYSTEM STATUS</p>
+      <ul>
+        <li><span>Pipeline</span><strong>ACTIVE</strong></li>
+        <li><span>Automation engine</span><strong>RUNNING</strong></li>
+        <li><span>Ledger lag</span><strong>0.00ms</strong></li>
+      </ul>
+      <p class="status-head stack-head">BUILT WITH</p>
+      <p class="stack-line">Python · Django · Next.js · Rust · React · TypeScript · PostgreSQL</p>
+    </aside>
+  </div>
+</section>
 
-  <article class="sys">
-    <div class="sys-side"><span class="sys-no">S.02</span><span class="sys-cat">Intelligence &amp; Efficiency</span></div>
-    <div class="sys-body">
-      <h3>AI Integrations &amp; Workflow Automation</h3>
-      <p>Stop wasting valuable engineering hours on repetitive administrative workloads. We design automated microservices that handle data validation, natural language parsing, and event-driven architectures. By safely implementing LLMs and strict programmatic checkpoints, your system works quietly in the background without needing human oversight.</p>
+<section class="strip">
+  <div class="wrap strip-inner">
+    <span>ENGINEER.</span><span>INTEGRATE.</span><span>AUTOMATE.</span>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="kicker">START HERE</p>
+    <h2 class="h2">Sound familiar?</h2>
+    <div class="teasers">
+      <a class="teaser" href="problem.html">
+        <h3>Your business shouldn't run on copy-paste.</h3>
+        <p>Manual data transfers between systems, eating your day — every day.</p>
+        <span class="teaser-link">Read the problem →</span>
+      </a>
+      <a class="teaser" href="systems.html">
+        <h3>Systems that carry the weight.</h3>
+        <p>Custom backends, AI automation, and ledgers that sync instantly — built around how you actually work.</p>
+        <span class="teaser-link">See the systems →</span>
+      </a>
+      <a class="teaser" href="build.html">
+        <h3>Built for small businesses.</h3>
+        <p>Websites, custom tools, and integrations — good software at sensible pricing.</p>
+        <span class="teaser-link">What we build →</span>
+      </a>
     </div>
-  </article>
-
-  <article class="sys">
-    <div class="sys-side"><span class="sys-no">S.03</span><span class="sys-cat">Next-Gen Systems</span></div>
-    <div class="sys-body">
-      <h3>Atomic Ledger &amp; Sync Systems</h3>
-      <p>For high-throughput environments where data errors mean lost capital. We build custom transactional backends that guarantee zero double-bookings, flawless asset tracking, and instant database synchronization. If an operational event happens anywhere in your business, it updates everywhere — atomically and securely.</p>
-    </div>
-  </article>
-
-  <div class="logstrip" aria-hidden="true">
-    <span>TX_0492 · 100.0 · BALANCED</span><span>TX_0493 · 432.5 · SYNCED</span><span>TX_0494 · 78.25 · BALANCED</span><span>LEDGER_LAG · 0.00ms</span><span>SYNC · ALL SYSTEMS</span>
   </div>
 </section>
 
-<!-- BUILD -->
-<section id="build" class="block">
-  <div class="block-head">
-    <span class="block-no">03</span>
-    <h2>What we can build for you</h2>
-    <span class="block-note">for small and growing businesses</span>
-  </div>
-  <div class="spec-rows">
-    <a class="spec" href="#talk"><span class="spec-name">Business Websites</span><span class="spec-desc">To get online and bring enquiries in.</span><span class="spec-arrow">→</span></a>
-    <a class="spec" href="#talk"><span class="spec-name">Custom Business Tools</span><span class="spec-desc">To manage bookings, customers, jobs and records.</span><span class="spec-arrow">→</span></a>
-    <a class="spec" href="#talk"><span class="spec-name">Automation &amp; Integrations</span><span class="spec-desc">To connect tools and cut repetitive admin work.</span><span class="spec-arrow">→</span></a>
-  </div>
-</section>
-
-<!-- CTA -->
-<section id="talk" class="talk">
-  <p class="file-line">daemon_studio — /contact</p>
-  <h2>Good software.<br><em>Sensible pricing.</em></h2>
-  <p class="talk-p">Built for small businesses, without enterprise budgets. Tell us what's eating your team's time — we'll show you what software can take off your plate.</p>
-  <a class="talk-btn" href="#talk">Let's Talk</a>
-</section>
-
-</main>
-
-<footer class="footer">
-  <p class="footer-mark">DAEMON<span>.</span></p>
-  <div class="footer-row">
-    <span>ENGINEER. INTEGRATE. AUTOMATE.</span>
-    <span>Software Studio · Accepting New Projects</span>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="wordmark light">DAEMON<span>.</span></p>
+    <nav class="footer-nav">
+      <a href="problem.html">The Problem</a>
+      <a href="systems.html">Systems</a>
+      <a href="build.html">What We Build</a>
+      <a href="contact.html">Let's Talk</a>
+    </nav>
+    <p class="footer-note">Daemon Studio — Software Studio</p>
   </div>
 </footer>
 
